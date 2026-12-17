@@ -1,6 +1,6 @@
 # Hi, I'm Colin Cook
 
-I'm an AI engineer and creative marketing builder, and the founder of ColinBioTech Enterprises in Lompoc, California. I build practical AI systems and creative workflows that help businesses respond to customers, produce content, and reduce repetitive work—with human review where it matters.
+I lead ColinBioTech Enterprises, where we build AI receptionists and lead follow-up workflows. My engineering focus is making those systems easy to monitor and giving people a clear way to step in.
 
 ## What I build
 - AI receptionists and voice agents for answering common questions, capturing leads, booking appointments, and handing off to a person
